@@ -25,7 +25,7 @@ SQL Server — raw → staging → clean layers, collection date on every record
 Power BI dashboard (6 pages: Welcome, Market Overview, Price Trends,
                     Developer Comparison, Investment Opportunities, Recommendation)
       ▲
-Windows Task Scheduler — daily unattended run (battery-safe settings)
+Windows Task Scheduler — daily unattended run 
 ```
 
 **Key design decisions**
