@@ -45,11 +45,17 @@ Windows Task Scheduler — daily unattended run (battery-safe settings)
 
 ## Dashboard
 
+![Welcome](images/welcome.png)
+
 ![Market Overview](images/market-overview.png)
 
 ![Price Trends](images/price-trends.png)
 
+![Developer Comparison](images/developer-comparison.png)
+
 ![Investment Opportunities](images/investment-opportunities.png)
+
+![Recommendation](images/recommendation.png)
 
 ## Repository structure
 
