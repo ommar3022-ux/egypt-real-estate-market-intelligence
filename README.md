@@ -43,6 +43,23 @@ Windows Task Scheduler — daily unattended run (battery-safe settings)
 - **Headline discount ≠ best deal:** the largest discount (−45.06%, June by SODIC) requires a 92.2% down payment, while financed deals like Ivoire West (−44.29%, 5% down, 10 years) rank higher on NPV effective price.
 - **Delivery profile:** ~58% of tracked supply delivers in 2029–2030.
 
+## Dashboard
+
+![Market Overview](images/market-overview.png)
+
+![Price Trends](images/price-trends.png)
+
+![Investment Opportunities](images/investment-opportunities.png)
+
+## Repository structure
+
+```
+src/scraper_nile_crest.py   Daily collector (5 areas, 12 listings each, rate-limited)
+src/load_to_sql.py          CSV → SQL Server loader (idempotent per date)
+sql/schema_and_kpis.sql     Raw/staging/clean tables, fact table, median-price view
+images/                     Dashboard screenshots
+```
+
 ## Tech stack
 
 - **Python** — scraper and SQL loader (requests, pandas, pyodbc)
